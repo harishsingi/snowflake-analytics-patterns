@@ -1,0 +1,5 @@
+{
+  "database": ":memory:",
+  "min_order_total": 0.0,
+  "allowed_statuses": ["completed", "refunded"]
+}
